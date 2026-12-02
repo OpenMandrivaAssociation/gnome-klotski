@@ -3,11 +3,11 @@
 
 Name:		gnome-klotski
 Version:	3.38.2
-Release:	12
+Release:	13
 Summary:	GNOME Klotski game
 License:	GPLv2+ and GFDL
 Group:		Games/Puzzles
-URL:		https://wiki.gnome.org/Klotski
+URL:		https://wiki.gnome.org/Apps/Klotski
 Source0:	https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 BuildRequires:	pkgconfig(gtk+-3.0) >= 3.4.0
 BuildRequires:	pkgconfig(librsvg-2.0) >= 2.32.0
